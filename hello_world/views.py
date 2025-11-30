@@ -4,7 +4,7 @@ from hello_world.formater import SUPPORTED, PLAIN
 from flask import request
 
 my_name = "Beata"
-msg = "Hello World!"
+msg = "Greetings from the DevOps classes!"
 
 @app.route('/')
 def index():
